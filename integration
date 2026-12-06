@@ -769,6 +769,7 @@
   "bourboqui/ha-brickowl",
   "bowbikes/layered-logic-mirror-ha",
   "bradleyseanf/ha-kiosk-screen-dimmer",
+  "bradlrein/dimplex-modbus",
   "BrainDeLook/sms-gammu-viewer-ha",
   "bramd/qstream-ha",
   "bramkragten/mind",
